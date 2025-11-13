@@ -1,0 +1,215 @@
+{
+    "eventos": [
+        {
+            "tipo": {
+                "tipologia": "conferencia",
+                "imagen": "https://source.unsplash.com/800x600/?conference,technology",
+                "color": "azul"
+            },
+            "nombre": "Conferencia de Tecnología 2024",
+            "fecha": "2024-01-20T10:00:00Z",
+            "duracion": 4.0,
+            "lugar": "Centro de Convenciones Principal",
+            "color": "azul",
+            "participantes": ["Ana Garcia", "Carlos Lopez", "Maria Rodriguez"],
+            "estado": {
+                "nombre": "enCurso",
+                "fechaCambio": "2024-01-15T14:30:00Z"
+            },
+            "descripcion": "Conferencia anual sobre las últimas tendencias tecnológicas y desarrollo de software. Incluye workshops prácticos y networking con expertos de la industria.",
+            "urlWeb": "https://www.techconference2024.com",
+            "latitud": 40.4168,
+            "longitud": -3.7038
+        },
+        {
+            "tipo": {
+                "tipologia": "taller",
+                "imagen": "https://source.unsplash.com/800x600/?workshop,coding",
+                "color": "verde"
+            },
+            "nombre": "Taller de SwiftUI Avanzado",
+            "fecha": "2024-02-15T09:30:00Z",
+            "duracion": 3.0,
+            "lugar": "Aula Magna Universidad",
+            "color": "verde",
+            "participantes": ["Pedro Martinez", "Laura Sanchez", "Carlos Ruiz"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-10T09:00:00Z"
+            },
+            "descripcion": "Taller práctico sobre técnicas avanzadas de SwiftUI y arquitectura de aplicaciones iOS. Perfecto para desarrolladores que quieren llevar sus skills al siguiente nivel.",
+            "urlWeb": "https://www.iosdevworkshop.com",
+            "latitud": 40.4238,
+            "longitud": -3.6917
+        },
+        {
+            "tipo": {
+                "tipologia": "social",
+                "imagen": "https://source.unsplash.com/800x600/?networking,people",
+                "color": "rojo"
+            },
+            "nombre": "Networking Empresarial",
+            "fecha": "2024-01-25T18:00:00Z",
+            "duracion": 2.5,
+            "lugar": "Hotel Downtown",
+            "color": "rojo",
+            "participantes": ["Juan Perez", "Ana Garcia", "Miguel Torres", "Sofia Lopez"],
+            "estado": {
+                "nombre": "completado",
+                "fechaCambio": "2024-01-26T20:00:00Z"
+            },
+            "descripcion": "Evento de networking para profesionales y emprendedores. Oportunidad única para conectar con líderes de la industria.",
+            "urlWeb": "",
+            "latitud": 40.4192,
+            "longitud": -3.7055
+        },
+        {
+            "tipo": {
+                "tipologia": "cultural",
+                "imagen": "https://source.unsplash.com/800x600/?art,exhibition",
+                "color": "morado"
+            },
+            "nombre": "Festival de Arte Contemporáneo",
+            "fecha": "2024-03-10T11:00:00Z",
+            "duracion": 6.0,
+            "lugar": "Museo de Arte Moderno",
+            "color": "morado",
+            "participantes": ["Elena Vargas", "David Kim", "Isabel Chen"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-05T10:00:00Z"
+            },
+            "descripcion": "Exposición y festival que reúne a los artistas contemporáneos más influyentes del momento. Incluye instalaciones interactivas y performances en vivo.",
+            "urlWeb": "https://www.artfest2024.com",
+            "latitud": 40.4100,
+            "longitud": -3.6944
+        },
+        {
+            "tipo": {
+                "tipologia": "deportivo",
+                "imagen": "https://source.unsplash.com/800x600/?marathon,running",
+                "color": "naranja"
+            },
+            "nombre": "Maratón Ciudad 2024",
+            "fecha": "2024-04-21T08:00:00Z",
+            "duracion": 8.0,
+            "lugar": "Parque Central",
+            "color": "naranja",
+            "participantes": ["Marathon Runners Club", "FitLife Team", "Urban Athletes"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-08T12:00:00Z"
+            },
+            "descripcion": "La maratón anual de la ciudad con rutas certificadas. Participa en 10K, 21K o 42K. Incluye feria deportiva y actividades para toda la familia.",
+            "urlWeb": "https://www.citymarathon2024.com",
+            "latitud": 40.4285,
+            "longitud": -3.6996
+        },
+        {
+            "tipo": {
+                "tipologia": "empresarial",
+                "imagen": "https://source.unsplash.com/800x600/?leadership,business",
+                "color": "amarillo"
+            },
+            "nombre": "Cumbre de Liderazgo Digital",
+            "fecha": "2024-02-28T09:00:00Z",
+            "duracion": 5.0,
+            "lugar": "Centro de Innovación Tecnológica",
+            "color": "amarillo",
+            "participantes": ["Tech Leaders Association", "Digital Executives Club"],
+            "estado": {
+                "nombre": "enCurso",
+                "fechaCambio": "2024-02-01T08:00:00Z"
+            },
+            "descripcion": "Cumbre exclusiva para CEOs y líderes digitales. Discusiones sobre transformación digital, IA y estrategias de crecimiento en la era digital.",
+            "urlWeb": "https://www.digitalleadership2024.com",
+            "latitud": 40.4152,
+            "longitud": -3.6982
+        },
+        {
+            "tipo": {
+                "tipologia": "conferencia",
+                "imagen": "https://source.unsplash.com/800x600/?ai,technology",
+                "color": "azul"
+            },
+            "nombre": "Inteligencia Artificial en la Empresa",
+            "fecha": "2024-03-05T14:00:00Z",
+            "duracion": 3.5,
+            "lugar": "Centro de Convenciones Digital",
+            "color": "azul",
+            "participantes": ["AI Experts Group", "Tech Innovators"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-12T11:00:00Z"
+            },
+            "descripcion": "Conferencia especializada en aplicaciones prácticas de IA para negocios. Casos de éxito y herramientas implementables.",
+            "urlWeb": "https://www.aibusiness2024.com",
+            "latitud": 40.4175,
+            "longitud": -3.7002
+        },
+        {
+            "tipo": {
+                "tipologia": "taller",
+                "imagen": "https://source.unsplash.com/800x600/?design,creative",
+                "color": "verde"
+            },
+            "nombre": "Diseño UX/UI para Móviles",
+            "fecha": "2024-02-22T10:00:00Z",
+            "duracion": 4.0,
+            "lugar": "Escuela de Diseño Digital",
+            "color": "verde",
+            "participantes": ["Design Team Pro", "UX Researchers"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-18T15:30:00Z"
+            },
+            "descripcion": "Taller intensivo sobre mejores prácticas en diseño de interfaces móviles. Incluye ejercicios prácticos y revisión de portfolios.",
+            "urlWeb": "https://www.mobiledesignworkshop.com",
+            "latitud": 40.4210,
+            "longitud": -3.6950
+        },
+        {
+            "tipo": {
+                "tipologia": "cultural",
+                "imagen": "https://source.unsplash.com/800x600/?music,concert",
+                "color": "morado"
+            },
+            "nombre": "Festival de Música Indie",
+            "fecha": "2024-05-15T16:00:00Z",
+            "duracion": 7.0,
+            "lugar": "Anfiteatro del Parque",
+            "color": "morado",
+            "participantes": ["Indie Bands Collective", "Music Lovers Club"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-20T12:00:00Z"
+            },
+            "descripcion": "Festival que reúne a las bandas indie más prometedoras del país. Tres escenarios, food trucks y zona de merch.",
+            "urlWeb": "https://www.indiefest2024.com",
+            "latitud": 40.4250,
+            "longitud": -3.6900
+        },
+        {
+            "id": "J0K1L2M3-N4O5-6P7Q-8R9S-T0U1V2W3X4Y5",
+            "tipo": {
+                "tipologia": "deportivo",
+                "imagen": "https://source.unsplash.com/800x600/?yoga,wellness",
+                "color": "naranja"
+            },
+            "nombre": "Retiro de Yoga y Bienestar",
+            "fecha": "2024-03-30T07:00:00Z",
+            "duracion": 6.0,
+            "lugar": "Centro de Bienestar Natural",
+            "color": "naranja",
+            "participantes": ["Yoga Community", "Wellness Enthusiasts"],
+            "estado": {
+                "nombre": "planificado",
+                "fechaCambio": "2024-01-25T09:00:00Z"
+            },
+            "descripcion": "Retiro de un día dedicado al yoga, meditación y alimentación consciente. Instructores certificados y ambiente relajante.",
+            "urlWeb": "https://www.yogaretreat2024.com",
+            "latitud": 40.4300,
+            "longitud": -3.6850
+        }
+    ]
+}
